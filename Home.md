@@ -7,9 +7,9 @@ General Outline of items to be documented:
 * Branching suggestions
 * Scripts
     - MeshDeformScript.cs
-- Implementations
---- UI Menu
---- Skybox
---- Hands
---- XR Rig
---- Teleportation
+* Implementations
+    - UI Menu
+    - Skybox
+    - Hand Models
+    - XR Rig
+    - Teleportation
