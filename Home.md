@@ -5,6 +5,7 @@ General Outline of items to be documented:
 * Loading the Simulation on an Oculus Quest Headset
 * Controls
 * Branching suggestions
+* Building a Unity project by scratch
 * Scripts
     - MeshDeformScript.cs
 * Implementations
