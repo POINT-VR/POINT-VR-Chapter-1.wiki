@@ -1,1 +1,15 @@
 Welcome to the POINT-VR-Chapter-1 wiki!
+
+Currently in progress.
+General Outline of items to be documented:
+- Loading the Simulation on an Oculus Quest Headset
+- Controls
+- Branching suggestions
+- Scripts
+--- MeshDeformScript.cs
+- Implementations
+--- UI Menu
+--- Skybox
+--- Hands
+--- XR Rig
+--- Teleportation
