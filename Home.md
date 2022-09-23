@@ -5,7 +5,7 @@ General Outline of items to be documented:
 * Loading the Simulation on an Oculus Quest Headset
 * Controls
 * Branching suggestions
-* [Building a Unity project from our current build](https://github.com/POINT-VR/POINT-VR-Chapter-1/wiki/Building-the-Unity-project-from-scratch)
+* [Building a Unity project from our current build](https://github.com/POINT-VR/POINT-VR-Chapter-1/wiki/Building-the-Unity-project-from-our-current-build)
 * Scripts
     - MeshDeformScript.cs
 * Implementations
