@@ -14,3 +14,4 @@ General Outline of items to be documented:
     - Hand Models
     - XR Rig
     - Teleportation
+    - [Subtitles](https://github.com/POINT-VR/POINT-VR-Chapter-1/wiki/Subtitles)
