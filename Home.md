@@ -5,7 +5,7 @@ General Outline of items to be documented:
 * [Building an APK file](https://github.com/POINT-VR/POINT-VR-Chapter-1/wiki/Building-an-APK-file)
 * [Loading and testing the Simulation](https://github.com/POINT-VR/POINT-VR-Chapter-1/wiki/Loading-the-simulation-onto-a-VR-headset#borrowing-an-oculus-quest-from-the-idea-lab) 
     - On an Meta Quest Headset
-    - [Experimental] via emulating a VR Headset on a PC
+    - [Experimental] [On a PC](https://github.com/POINT-VR/POINT-VR-Chapter-1/wiki/Testing-Without-a-Headset)
 * Controls
 * [Creating Feature Branches](https://github.com/POINT-VR/POINT-VR-Chapter-1/wiki/Creating-Feature-Branches)
 * [Creating a Unity project from this repository](https://github.com/POINT-VR/POINT-VR-Chapter-1/wiki/Creating-a-Unity-project-from-this-repository)
