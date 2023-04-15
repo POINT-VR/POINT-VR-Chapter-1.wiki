@@ -53,3 +53,4 @@ Refer to this thread for more information: https://forum.unity.com/threads/unity
 
 ## [Experimental] Emulating on a PC
 *Under construction.
+To see a guide on testing via the Unity editor on a PC see [here](https://github.com/POINT-VR/POINT-VR-Chapter-1/wiki/Testing-Without-a-Headset).
