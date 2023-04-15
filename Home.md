@@ -2,8 +2,8 @@
 
 Currently in progress.
 General Outline of items to be documented:
-* Building an APK file
-* Loading and testing the Simulation 
+* [Building an APK file](https://github.com/POINT-VR/POINT-VR-Chapter-1/wiki/Building-an-APK-file)
+* [Loading and testing the Simulation](https://github.com/POINT-VR/POINT-VR-Chapter-1/wiki/Loading-the-simulation-onto-a-VR-headset#borrowing-an-oculus-quest-from-the-idea-lab) 
     - On an Meta Quest Headset
     - [Experimental] via emulating a VR Headset on a PC
 * Controls
