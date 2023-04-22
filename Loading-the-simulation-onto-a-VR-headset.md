@@ -23,7 +23,7 @@
 
 ## Sideloading the APK onto the Headset
 
-1) Connect the headset to your PC with the USB cable
+1) Connect the headset (switched on) to your PC with the USB cable
 2) Open SideQuest
 3) In the top-right corner, select "Install APK file from folder on computer"
 4) Select the test APK to sideload
