@@ -7,7 +7,7 @@
 3) Windows users will be required to download Oculus drivers: https://developer.oculus.com/downloads/package/oculus-go-adb-drivers/
 4) Get the Oculus App on your iOS and Android device or Oculus Developer Hub on your Windows PC
 5) Create or sign into your Facebook account or Oculus account (these may soon be forcibly be migrated into Facebook accounts)
-6) Register as a developer on this account (you will have to create a new organization, which can be anything at all)
+6) Register as a developer on this account (you will have to set up text messaging 2FA and create a new organization, which can be anything at all)
 
 ## Borrowing an Oculus Quest from the IDEA Lab
 
