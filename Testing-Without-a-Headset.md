@@ -39,3 +39,7 @@ Now, you can enter Play Mode in the Unity Editor. Several tips:
 <img src="https://user-images.githubusercontent.com/69097387/233864432-68cf97a7-fb14-437d-90ea-9f2d7a1c891c.png" width="80%">
 
 - In **Play Mode** (so that changes are not permanent), you have to disable the `Hand Controller` script component in the `PlayerBase -> Player (Clone) -> LeftHand -> Hand_L` and `PlayerBase -> Player (Clone) -> RightHand -> Hand_R` GameObjects before you can move them around (as you would do in Scene View) to simulate hand movement.
+
+# Cleaning Up
+
+Remember to **discard** all your changes to the Input System (they should show up as `POINT-VR-Chapter-1\Assets\POINT\InputAssets\Controls.inputactions` in GitHub Desktop) *before* committing your changes; remember that these changes were temporary and for local testing only!
