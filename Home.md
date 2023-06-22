@@ -10,7 +10,7 @@ General Outline of items to be documented:
 * [Creating Feature Branches](https://github.com/POINT-VR/POINT-VR-Chapter-1/wiki/Creating-Feature-Branches)
 * [Creating a Unity project from this repository](https://github.com/POINT-VR/POINT-VR-Chapter-1/wiki/Creating-a-Unity-project-from-this-repository)
 * Scripts
-    - MeshDeformScript.cs
+    - GridScript.cs
 * Implementations
     - [UI Menu](https://github.com/POINT-VR/POINT-VR-Chapter-1/wiki/UI-Menu)
     - Skybox
