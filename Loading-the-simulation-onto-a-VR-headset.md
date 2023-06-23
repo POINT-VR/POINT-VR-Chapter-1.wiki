@@ -1,13 +1,24 @@
 # How to Test the APK Builds
 
-## Setting Up Your Testing Environment
+## Setting Up Your Testing Environment for Sideloading Android APKS
 
-1) On your PC, Download SideQuest: https://sidequestvr.com/download
-2) This will require you to make or sign into a SideQuest account
-3) Windows users will be required to download Oculus drivers: https://developer.oculus.com/downloads/package/oculus-go-adb-drivers/
-4) Get the Oculus App on your iOS and Android device or Oculus Developer Hub on your Windows PC
-5) Create or sign into your Facebook account or Oculus account (these may soon be forcibly be migrated into Facebook accounts)
-6) Register as a developer on this account (you will have to set up text messaging 2FA and create a new organization, which can be anything at all)
+1) On your PC, Download the __Advanced Installer__ of SideQuest: https://sidequestvr.com/download
+2) The official SideQuest site has detailed instructions if you get stuck installing SideQuest and connecting it to your Quest headset.
+3) Users might need to download Oculus drivers: https://developer.oculus.com/downloads/package/oculus-go-adb-drivers/
+
+## Sideloading the APK onto the Headset
+
+1) Connect the headset (switched on) to your PC with the USB C cable. Headset should already be in developer mode.
+2) Open SideQuest
+3) Authorize the transfer of files inside the headset.
+4) In the top-right corner, select "Install APK file from folder on computer" <img height="20"  src="https://github.com/POINT-VR/POINT-VR-Chapter-1/assets/76478185/5af5da69-0e36-432a-a1da-8e301d6962ed" />
+5) Select the test APK to sideload (We keep all our APKs in the Builds folder)
+6) In the headset, navigate to your apps
+7) Change from All apps to Unknown Source
+ <img height="200"  src="https://github.com/POINT-VR/POINT-VR-Chapter-1/assets/76478185/71e26db8-f12b-462b-9816-c41280825773" />
+ <img height="200"  src="https://github.com/POINT-VR/POINT-VR-Chapter-1/assets/76478185/ef9517bf-e463-4e33-82ac-435f5acf0b26" />
+
+8) Run the now installed app on the headset
 
 ## Borrowing an Oculus Quest from the IDEA Lab
 
@@ -21,17 +32,7 @@
 8) When you are done with the headset, reset it and return it to the IDEA Lab during normal hours
 9) If you forgot to reset it before turning it in, you can remove it from your Oculus account here: https://secure.oculus.com/my/devices/
 
-## Sideloading the APK onto the Headset
-
-1) Connect the headset (switched on) to your PC with the USB cable
-2) Open SideQuest
-3) In the top-right corner, select "Install APK file from folder on computer"
-4) Select the test APK to sideload
-5) In the headset, navigate to your apps
-6) Change from All apps to Unknown Source
-7) Run the project from this folder
-
-## How to test Unity project with Oculus Quest 2 and Virtual Display
+## [Experimental] How to test Unity project with Oculus Quest 2 and Virtual Display
 For those who have already purchased Virtual Display and wanted to test a project wirelessly.  
 This only works for Windows.  
 Refer to this thread for more information: https://forum.unity.com/threads/unity-editor-and-virtual-desktop.881449/#post-6422274  
