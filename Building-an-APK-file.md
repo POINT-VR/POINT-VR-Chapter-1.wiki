@@ -56,3 +56,7 @@
 25) Set the Run Device to All compatible devices
 26) Select Build
 27) Ensure that you are placing your build in the Builds folder of the project folder
+
+Side Note: The Product Name in the Player Settings Menu sets the name of the app you will see inside the headset.
+<img src="https://github.com/POINT-VR/POINT-VR-Chapter-1/assets/76478185/75e375bf-6d8f-44dd-9661-690bab870eb2" height="300" />
+<img src="https://github.com/POINT-VR/POINT-VR-Chapter-1/assets/76478185/82efe57a-ba0f-4111-b71d-cbafa3bc423f" height="300" />
