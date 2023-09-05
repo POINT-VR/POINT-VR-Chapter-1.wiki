@@ -1,16 +1,18 @@
-## What is git?
+## [What is Git?](https://github.com/git-guides/)
 - Git is a version control manager. Git allows you to have multiple development versions at a time. It is also meant to be utilized to help manage parallel software developments.
+- The most common way of interfacing with Git is via a command line interface, however for this project we will discuss different interface methods.
 - Git utilizes different types of repositories (repos): local vs remote
-- This is a basic structure of git commands and workflow used. (Have image of basic git command workflow structure)
+- This is a [basic structure of git commands and workflow](https://uidaholib.github.io/get-git/3workflow.html) used.
+<img src="https://uidaholib.github.io/get-git/images/workflow.png" width="500">
 
-## GitHub and Git
+## [GitHub](https://docs.github.com/en/get-started/quickstart/hello-world) and Git
 
 - GitHub is an cloud-based service for storing projects and using Git.
-### Making a GitHub Account
-### GitHub Desktop
+### [Making a GitHub Account](https://github.com/join)
+### [GitHub Desktop](https://desktop.github.com/)
 
 ## Our Workflow
-
+Make sure to contact Sonali on our discord with your GitHub username to be added to the POINT GitHub team. 
 - Branches
  - Develop
  - Feature Branches
