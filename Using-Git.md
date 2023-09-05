@@ -7,7 +7,7 @@
 
 ## [GitHub](https://docs.github.com/en/get-started/quickstart/hello-world) and Git
 
-- GitHub is an cloud-based service for storing projects and using Git.
+- GitHub is a cloud-based service for storing projects that utilizes Git.
 ### [Making a GitHub Account](https://github.com/join)
 ### [GitHub Desktop](https://desktop.github.com/)
 
