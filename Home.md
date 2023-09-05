@@ -5,18 +5,17 @@ Welcome to the POINT-VR project. If you're interested in joining the VR Producti
 
 Note: If you weren't at our Onboarding Meeting this fall, make sure to join the [discord](https://discord.gg/DQt9pwcUAc) and message George Bayliss (.27283 on discord) to tell us that you want to join the team.
 
-<img src="https://github.com/POINT-VR/POINT-VR-Chapter-1/assets/76478185/910f8133-e8ee-4985-9512-10dcc5d40b61" alt="New-Unity-Logo" width="45">
+### <img src="https://github.com/POINT-VR/POINT-VR-Chapter-1/assets/76478185/910f8133-e8ee-4985-9512-10dcc5d40b61" alt="New-Unity-Logo" width="45"> 1.  [Using Unity](https://github.com/POINT-VR/POINT-VR-Chapter-1/wiki/Using-Unity) 
+Unity is a tool that is often used for game development or animation. In our case, Unity allows us to translate formulas and ideas into graphics right out the box. It's safe to say that without Unity, this project likely wouldn't exist. As a member of the production team, you will need to learn how to use Unity. The <ins>_Using Unity_</ins> page offers learning tools for those new to the program and details the necessary software and specific version of Unity which we use.
 
-1. [(Using Unity)](https://github.com/POINT-VR/POINT-VR-Chapter-1/wiki/Using-Unity) Unity is a tool that is often used for game development or animation. In our case, Unity allows us to translate formulas and ideas into graphics right out the box. It's safe to say that without Unity, this project likely wouldn't exist. As a member of the production team, you will need to learn how to use Unity. The <ins>_Using Unity_</ins> page offers learning tools for those new to the program and details the necessary software and specific version of Unity which we use.
+### <img src="https://github.com/POINT-VR/POINT-VR-Chapter-1/assets/76478185/4a31cc05-09fd-4749-aa09-bf3d5f07375c" alt="C#-Logo" width="45"> 2. [Scripting in Unity](https://github.com/POINT-VR/POINT-VR-Chapter-1/wiki/Scripting-in-Unity)
+Unity scripts are the nuts and bolts of a unity project. It is important that you feel comfortable writing scripts because they are the backbone of our project. If Unity scripting is your first introduction to Object Orientated Programming, you should check out the <ins>_Scripting in Unity_</ins> page. Those with experience are free to skip it.
 
-<img src="https://github.com/POINT-VR/POINT-VR-Chapter-1/assets/76478185/4a31cc05-09fd-4749-aa09-bf3d5f07375c" alt="C#-Logo" width="45">
+### <img src="https://github.com/POINT-VR/POINT-VR-Chapter-1/assets/76478185/530277c5-5ba9-44a6-8f3d-0bf95aef271d" alt="Git-Logo" width="48"> 3. [Using Git](https://github.com/POINT-VR/POINT-VR-Chapter-1/wiki/Using-Git) 
+Git is a tool that allows multiple collaborators to work together on a code-based project and it is another essential program for the POINT-VR project. The <ins>_Using Git_</ins> page teaches you how to set up Git to work with Unity and describes guidelines for we use the tool in this project.
 
-2. [(Scripting in Unity)](https://github.com/POINT-VR/POINT-VR-Chapter-1/wiki/Scripting-in-Unity) Unity scripts are the nuts and bolts of a unity project. It is important that you feel comfortable writing scripts because they are the backbone of our project. If Unity scripting is your first introduction to Object Orientated Programming, you should check out the <ins>_Scripting in Unity_</ins> page. Those with experience are free to skip it.
-
-<img src="https://github.com/POINT-VR/POINT-VR-Chapter-1/assets/76478185/530277c5-5ba9-44a6-8f3d-0bf95aef271d" alt="Git-Logo" width="48">
-
-3. [(Using Git)](https://github.com/POINT-VR/POINT-VR-Chapter-1/wiki/Using-Git) Git is a tool that allows multiple collaborators to work together on a code-based project and it is another essential program for the POINT-VR project. The <ins>_Using Git_</ins> page teaches you how to set up Git to work with Unity and describes guidelines for we use the tool in this project.
-4. If you've looked through the above 3 pages and done the necessary things, then you're almost ready to start working on the project. Please message George Bayliss (.27283 on discord) to set up a meeting. This meeting is to verify that you're ready to start, set up a couple more things, and give you the next steps to get a task to work on.
+### 4. Message the team
+If you've looked through the above 3 pages and done the necessary things, then you're almost ready to start working on the project. Please message George Bayliss (.27283 on discord) to set up a meeting. This meeting is to verify that you're ready to start, set up a couple more things, and give you the next steps to get a task to work on.
 
 ## Items already documented or to be documented:
 * [Building an APK file](https://github.com/POINT-VR/POINT-VR-Chapter-1/wiki/Building-an-APK-file)
