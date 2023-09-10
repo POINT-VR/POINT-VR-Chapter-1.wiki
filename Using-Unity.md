@@ -21,7 +21,7 @@ You should also select 'Microsoft Visual Studio Community 2019' unless you alrea
 Feel free to mess around in Unity and employ your own strategies in using the tool.
 If you want a more structured approach the [Unity Tutorials](https://learn.unity.com/pathways) are highly recommended as a resource. For those new to Unity the [Unity Essentials](https://learn.unity.com/pathway/unity-essentials) is a good first pathway for you to explore. 
 
-###Learning Outcomes
+### Learning Outcomes
 * You know what a scene is.
 * You know a GameObject is and how to create one.
 * You know the difference between edit mode and play mode.
