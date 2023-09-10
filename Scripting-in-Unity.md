@@ -1,10 +1,31 @@
 ## Intro to Unity Scripting
 
-- Small intro about unity scripts and how they are important to the project
-- Most of the team uses Visual Studios as their IDE for working with C# scripts.
+Unity Scripting should come out of the box as Unity automatically installs Visual Studio on your machine.
+
+## Making a Script
+
+To make a script start by navigating into the assets window and right clicking.
+![image](https://github.com/POINT-VR/POINT-VR-Chapter-1/assets/91223430/bb0b82e2-fc82-4e92-927a-b86bf4e589da)
+
+Now hover over create and select C# script.
+
+![image](https://github.com/POINT-VR/POINT-VR-Chapter-1/assets/91223430/1c9fbff0-7317-4f11-be50-03c0744868df)
+
+Doing this will create a new script object.
+
+![image](https://github.com/POINT-VR/POINT-VR-Chapter-1/assets/91223430/c52f4ba5-6fec-4d39-b403-bd4a631a1a18)
+
+You can double click it to open it in Visual Studio.
+
+![image](https://github.com/POINT-VR/POINT-VR-Chapter-1/assets/91223430/e8ad393a-7375-48ef-98a8-da3d4a01d292)
+
+Once you're done writing your script you can add it to an object in the inspector window.
+![image](https://github.com/POINT-VR/POINT-VR-Chapter-1/assets/91223430/aa0f9f68-18c6-4aed-919f-f4fcfa742666)
+
+And you're good to go!
 
 ## Learning Scripting
-Our only expectation is that you know how to make a script, most of the skills you need will be learned through experience. That being said, if you want to learn scripting before you start you'll only be more prepared. 
+To start working on the team, our only expectation is that you know how to make a script; most of the skills you need will be learned through experience. That being said, if you want to learn scripting before you start you'll only be more prepared. 
 
 Unity Learn has some initial [guides](https://learn.unity.com/course/beginner-scripting) to starting with scripting.
 
