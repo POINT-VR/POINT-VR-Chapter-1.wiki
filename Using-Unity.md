@@ -25,13 +25,14 @@ If you want a more structured approach the [Unity Tutorials](https://learn.unity
 * You know what a scene is.
 * You know a GameObject is and how to create one.
 * You know the difference between edit mode and play mode.
+* You can manipulate the scene camera.
 * You can manipulate (position, size, shape, color etc...) a GameObject.
 * You know what components of a GameObject are and what they can do.
 * You can add components to a GameObject. 
 * You know what assets are and how to create them.
 * You can incorporate an asset into a scene.
 * You know what a prefab is and how to create one.
-* You can manipulate the main camera.
+* You can manipulate the player camera.
 * You can add sound to a scene.
 * You can add UI text to a scene. 
 * You can create parent and child GameObjects.
