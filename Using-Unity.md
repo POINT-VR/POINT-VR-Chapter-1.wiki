@@ -18,7 +18,20 @@ You should also select 'Microsoft Visual Studio Community 2019' unless you alrea
 
 ## Learning Unity 
 
-A starting point to learning Unity are Unity's own [tutorials](https://learn.unity.com/pathways). In particular the [Unity Essentials](https://learn.unity.com/pathway/unity-essentials) is a good first pathway for you to explore.
+Feel free to mess around in Unity and employ your own strategies in using the tool.
+If you want a more structured approach the [Unity Tutorials](https://learn.unity.com/pathways) are highly recommended as a resource. For those new to Unity the [Unity Essentials](https://learn.unity.com/pathway/unity-essentials) is a good first pathway for you to explore. 
 
-A good point to get to is where you would feel comfortable making a simple game in unity such as pong or whack-a-mole. 
-
+###Learning Outcomes
+* You know what a scene is.
+* You know a GameObject is and how to create one.
+* You know the difference between edit mode and play mode.
+* You can manipulate (position, size, shape, color etc...) a GameObject.
+* You know what components of a GameObject are and what they can do.
+* You can add components to a GameObject. 
+* You know what assets are and how to create them.
+* You can incorporate an asset into a scene.
+* You know what a prefab is and how to create one.
+* You can manipulate the main camera.
+* You can add sound to a scene.
+* You can add UI text to a scene. 
+* You can create parent and child GameObjects.
