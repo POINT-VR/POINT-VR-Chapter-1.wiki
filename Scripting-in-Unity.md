@@ -5,11 +5,12 @@ Unity Scripting should come out of the box as Unity automatically installs Visua
 ## Making a Script
 
 To make a script start by navigating into the assets window and right clicking.
-![image](https://github.com/POINT-VR/POINT-VR-Chapter-1/assets/91223430/bb0b82e2-fc82-4e92-927a-b86bf4e589da)
+
+<img src="https://github.com/POINT-VR/POINT-VR-Chapter-1/assets/91223430/bb0b82e2-fc82-4e92-927a-b86bf4e589da" alt="C#-Logo" width="800">
 
 Now hover over create and select C# script.
 
-![image](https://github.com/POINT-VR/POINT-VR-Chapter-1/assets/91223430/1c9fbff0-7317-4f11-be50-03c0744868df)
+<img src="https://github.com/POINT-VR/POINT-VR-Chapter-1/assets/91223430/1c9fbff0-7317-4f11-be50-03c0744868df" alt="C#-Logo" width="800">
 
 Doing this will create a new script object.
 
@@ -17,10 +18,11 @@ Doing this will create a new script object.
 
 You can double click it to open it in Visual Studio.
 
-![image](https://github.com/POINT-VR/POINT-VR-Chapter-1/assets/91223430/e8ad393a-7375-48ef-98a8-da3d4a01d292)
+<img src="https://github.com/POINT-VR/POINT-VR-Chapter-1/assets/91223430/e8ad393a-7375-48ef-98a8-da3d4a01d292" alt="C#-Logo" width="900">
 
 Once you're done writing your script you can add it to an object in the inspector window.
-![image](https://github.com/POINT-VR/POINT-VR-Chapter-1/assets/91223430/aa0f9f68-18c6-4aed-919f-f4fcfa742666)
+
+<img src="https://github.com/POINT-VR/POINT-VR-Chapter-1/assets/91223430/aa0f9f68-18c6-4aed-919f-f4fcfa742666" alt="C#-Logo" width="400">
 
 And you're good to go!
 
