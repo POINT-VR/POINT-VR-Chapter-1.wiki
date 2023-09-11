@@ -5,7 +5,7 @@
 - This is a [basic structure of git commands and workflow](https://uidaholib.github.io/get-git/3workflow.html) used.
 <img src="https://uidaholib.github.io/get-git/images/workflow.png" width="500">
 
-## [GitHub](https://docs.github.com/en/get-started/quickstart/hello-world) and Git
+## [GitHub](https://docs.github.com/en/get-started/quickstart/hello-world) and [Git](https://docs.github.com/en/get-started/using-git/about-git)
 
 - GitHub is a cloud-based service for storing projects that utilizes Git.
 ### [Making a GitHub Account](https://github.com/join)
