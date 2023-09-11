@@ -10,17 +10,15 @@
 - GitHub is a cloud-based service for storing projects that utilizes Git.
 ### [Making a GitHub Account](https://github.com/join)
 ### [GitHub Desktop](https://desktop.github.com/)
+While the most common way to interface with Git is via terminal i.e. some command line interface, GitHub offers an alternative for most simple use cases. GitHub Desktop is a visual GUI that allows you to pull, push, commit, and switch branches with a click. However for more complicated commands, it might be required to still have to use a command line interface (so it wouldn't hurt to learn to how to interface with Git via command line).
 
 ## Our Workflow
 Make sure to contact Sonali on our discord with your GitHub username to be added to the POINT GitHub team. 
 - Branches
- - Develop
- - Feature Branches
-- Pull Requests
-- Pushing and pulling
-- Authoring commits
-- Stashing and merging?
-
-## Other Resources
-
-- Maybe includes a video or other resource on github desktop with unity
+  - `develop` : Our main development work
+  - `feature-branch` : Work on specific features that will be merged into `develop` at some point
+- Pull Requests : A request to me that a `feature-branch` is ready to merged into `develop` and so should be reviewed for any potential file conflicts
+- Merging : Merging the file changes from one branch to another branch.
+- Pulling and Pushing: Interaction with the remote server version. Always `fetch origin` and `pull` before starting work, this ensures you are working on the most up to date version of files (you are unlikely to be working on the same branch with other people, but it is a good habit to have). `push` refers to pushing your latest changes to the GitHub for the team to see.
+- Authoring commits: Commits should be a good, but concise description of the changes you made and why they were implemented. This allows long term tracking of who has made changes to the project.
+- (Advanced) Stashing: Stashing allows you to store changes on your local system until later. They are not permanently saved and you can only keep one stash at a time. Particularly useful when you need to switch branches but you want to keep your changes that are not in a commit. 
