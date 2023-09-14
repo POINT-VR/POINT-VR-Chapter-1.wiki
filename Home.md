@@ -15,7 +15,7 @@ Unity scripts are the nuts and bolts of a unity project. It is important that yo
 Git is a tool that allows multiple collaborators to work together on a code-based project and it is another essential program for the POINT-VR project. The <ins>_Using Git_</ins> page teaches you how to set up Git to work with Unity and describes guidelines for we use the tool in this project.
 
 ### 4. Message the team
-If you've looked through the above 3 pages and done the necessary things, then you're almost ready to start working on the project. Please message George Bayliss (.27283 on discord) to set up a meeting. This meeting is to verify that you're ready to start, set up a couple more things, and give you the next steps to get a task to work on.
+If you've looked through the above 3 pages and done the necessary things, then you're almost ready to start working on the project. Please message George Bayliss (.27283 on discord).
 
 ## Items already documented or to be documented:
 * [Building an APK file](https://github.com/POINT-VR/POINT-VR-Chapter-1/wiki/Building-an-APK-file)
