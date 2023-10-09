@@ -11,6 +11,24 @@
 ### [Making a GitHub Account](https://github.com/join)
 ### [GitHub Desktop](https://desktop.github.com/)
 While the most common way to interface with Git is via terminal i.e. some command line interface, GitHub offers an alternative for most simple use cases. GitHub Desktop is a visual GUI that allows you to pull, push, commit, and switch branches with a click. However for more complicated commands, it might be required to still have to use a command line interface (so it wouldn't hurt to learn to how to interface with Git via command line).
+#### Connecting GitHub Desktop to our repository
+
+1.) First you want to clone the repository to your GitHub Desktop. You should be already logged into GitHub account in GitHub Desktop.
+
+<img src="https://github.com/POINT-VR/POINT-VR-Chapter-1/assets/76478185/5811bdf9-59f0-4384-8a23-82790c7e6017" alt="github-desktop_1" width="600" />
+
+2.) If you are logged in and a member of our organization you will see a section for POINT-VR. If you do not see that section, you might not be a member of our organization, in which case you should contact Sonali preferably via Discord.
+You can then select where in your local path you want the cloned repository to exist.
+
+<img src="https://github.com/POINT-VR/POINT-VR-Chapter-1/assets/76478185/552ef392-07dc-410f-ad5e-65d5f9e502e5" alt="github-desktop_2" width="600" />
+
+3.) On the side bar of GitHub Desktop, this repository should now be available.
+
+<img src="https://github.com/POINT-VR/POINT-VR-Chapter-1/assets/76478185/520ac441-8982-42ca-8382-00a8bb8783e3" alt="github-desktop_3" width="600" />
+
+4.) Once you are in the repository you can select which branch to check out.
+
+<img src="https://github.com/POINT-VR/POINT-VR-Chapter-1/assets/76478185/fed1c5d7-fe09-4efa-a44a-d30e27d024ea" alt="github-desktop_4" width="600" />
 
 ## Our Workflow
 Make sure to contact Sonali on our discord with your GitHub username to be added to the POINT GitHub team. 
