@@ -16,7 +16,7 @@ This guide contains the following sections:
 ## Debugging
 **Q: The audio clip is playing but I do not see the subtitles.**
 
-A: Ensure that (1) subtitles have been enabled in the Settings menu and (2) the subtitles are in a .txt file converted from a .vtt or .srt file, with the language code as a suffix (refer to `Assets/POINT/Audio/Narration/Resources/Narration_test_en.txt` as an example).
+A: Ensure that (1) subtitles have been enabled in the Settings menu and (2) the subtitles are in a `.txt` file converted from a `.vtt` or `.srt` file, with the language code as a suffix (refer to `Assets/POINT/Audio/Narration/Resources/Narration_test_en.txt` as an example). To convert, simply rename the `.vtt` or `.srt` extension to `.txt`.
 
 --
 
