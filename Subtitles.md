@@ -8,7 +8,7 @@ This guide contains the following sections:
 * 1. An Unity-compatible audio file (Supported types according to [Unity Documentation](https://docs.unity3d.com/Manual/AudioFiles.html): .mp3, .ogg, .wav, .aiff / .aif, .it, .s3m, .xm)
 * 2. A .txt file containing contents from either a .vtt or .srt file, with the suffix "_<[ISO 639-1 Language Code](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes)>" (e.g. "Narration_en.txt")
 
-> 💡The caption file *must* be of file type `.txt` in order to be loaded into Unity. For formatting of captions, currently only .srt font color and size tags, as well as bolding and italics have been developed.
+> 💡The caption file *must* be of file type `.txt` in order to be loaded into Unity. For formatting of captions, **currently only .srt font color and size tags, as well as bolding and italics have been developed.**
 3. To trigger the reading of the audio files and the subtitles, call the function `PlayClipWithSubtitles` by the `NarrationManager` script attached to the Player. Enter the name of the audio file (WITHOUT the file type) as the parameter.
 
 ![image](https://user-images.githubusercontent.com/69097387/221029811-226d9eee-a78b-4054-b632-601108ac828b.png)
