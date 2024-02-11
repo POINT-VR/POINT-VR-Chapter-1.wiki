@@ -1,6 +1,8 @@
 # Preface
 This guide features a quick tutorial on how to do some tasks related to the localization of *UI text* in the simulation. For localization of subtitles, please refer to [Subtitles](https://github.com/POINT-VR/POINT-VR-Chapter-1/wiki/Subtitles) instead.
 
+We are using Unity's Localization Package ([Quick Start Guide](https://docs.unity3d.com/Packages/com.unity.localization@1.2/manual/QuickStartGuide.html)) to handle translations for UI text.
+
 # Adding a new language
 ## For translators
 1. Download the `Translations.csv` file from this GitHub repository.
