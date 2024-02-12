@@ -39,4 +39,16 @@ We are using Unity's Localization Package ([Quick Start Guide](https://docs.unit
 
 The table should populate with the new translations and you should be good to go!
 
+# Set Up a UI Element for Localization (Developers Only)
+
+1. Find the TextMeshPro (Text also works but is not used in the project) component that requires localization. Right-click on the component in the Inspector and select `Localize`.
+
+![image](https://github.com/POINT-VR/POINT-VR-Chapter-1/assets/69097387/b9a2b400-5b4c-4236-9c3d-7049866d78c4)
+
+2. This will add a `Localize String Event` to the Inspector. Click on `String Reference` and select the correct key from the dropdown.
+
+![image](https://github.com/POINT-VR/POINT-VR-Chapter-1/assets/69097387/5ff0362f-99cb-46d2-929a-a45d5559080d)
+
+You are all set!
+
 
