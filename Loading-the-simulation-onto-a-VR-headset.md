@@ -14,7 +14,7 @@
 4) In the top-right corner, select "Install APK file from folder on computer" <img height="20"  src="https://github.com/POINT-VR/POINT-VR-Chapter-1/assets/76478185/5af5da69-0e36-432a-a1da-8e301d6962ed" />
 5) Select the test APK to sideload (We keep all our APKs in the Builds folder)
 6) In the headset, navigate to your apps
-7) Change from All apps to Unknown Source
+7) Change from All apps to Unknown Source (Meta updates their UI design so the images below might not be an accurate visual of the current app folder.)
  <img height="200"  src="https://github.com/POINT-VR/POINT-VR-Chapter-1/assets/76478185/71e26db8-f12b-462b-9816-c41280825773" />
  <img height="200"  src="https://github.com/POINT-VR/POINT-VR-Chapter-1/assets/76478185/ef9517bf-e463-4e33-82ac-435f5acf0b26" />
 
