@@ -12,8 +12,6 @@ Unity has an application called the Unity Hub which lets you easily organize you
 ### Downloading the Right Version of Unity
 Now that you have the Unity Hub you need to get the version of unity that we work with. Go to [this site](https://unity.com/releases/editor/archive) and find the Unity version **'Unity 2019.4.20'**. Click the blue button that says 'Unity Hub' next to the version number. This should take you to the Unity Hub where you will see a screen that says 'Add Modules'. Make sure to select **'Android Build Support'**, **'WebGL Build Support'** and **'Windows Build Support (IL2CPP)'**. 
 
-<img src="https://cdn.discordapp.com/attachments/886315453662785576/893982247651250226/unknown.png" width="500">
-
 You should also select 'Microsoft Visual Studio Community 2019' unless you already have a version of Visual Studio installed on your machine. Go ahead and download the version of Unity now.
 
 ## Learning Unity 
