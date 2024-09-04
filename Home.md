@@ -3,7 +3,7 @@
 ## Getting Started (For Newcomers)
 Welcome to the POINT-VR project. If you're interested in joining the VR Production Team, below are the steps to get set up.
 
-Note: If you weren't at our Onboarding Meeting this fall, make sure to join the [discord](https://discord.gg/DQt9pwcUAc) and message Sonali Joshi to tell us that you want to join the team.
+Note: If you weren't at our Onboarding Meeting this fall, make sure to join the [discord](https://discord.gg/DQt9pwcUAc) and message Dante (HolyEnCroissant) to tell us that you want to join the team.
 
 ### <img src="https://github.com/POINT-VR/POINT-VR-Chapter-1/assets/76478185/040623bb-0bb8-4ecc-9aed-01a39309ca8a" alt="New-Unity-Logo" width="50"> 1.  [Using Unity](https://github.com/POINT-VR/POINT-VR-Chapter-1/wiki/Using-Unity) 
 Unity is a tool that is often used for game development or animation. In our case, Unity allows us to translate formulas and ideas into graphics right out the box. It's safe to say that without Unity, this project likely wouldn't exist. As a member of the production team, you will need to learn how to use Unity. The <ins>_Using Unity_</ins> page offers learning tools for those new to the program and details the necessary software and specific version of Unity which we use.
@@ -15,7 +15,7 @@ Unity scripts are the nuts and bolts of a unity project. It is important that yo
 Git is a tool that allows multiple collaborators to work together on a code-based project and it is another essential program for the POINT-VR project. The <ins>_Using Git_</ins> page teaches you how to set up Git to work with Unity and describes guidelines for we use the tool in this project.
 
 ### 4. Message the team
-If you've looked through the above 3 pages and done the necessary things, then you're almost ready to start working on the project. Please message Sonali Joshi.
+If you've looked through the above 3 pages and done the necessary things, then you're almost ready to start working on the project. Please message Dante (HolyEnCroissant).
 
 ## Items already documented or to be documented:
 * [Building an APK file](https://github.com/POINT-VR/POINT-VR-Chapter-1/wiki/Building-an-APK-file)
