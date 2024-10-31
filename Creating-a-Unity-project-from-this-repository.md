@@ -27,18 +27,23 @@ If you already have Unity **v2019.4.20f1 (LTS)** installed, you may skip this se
 
 <img width="576" alt="Unity Hub installations: add modules" src="https://user-images.githubusercontent.com/69097387/191141005-b86a1b96-17bc-4a54-8f9d-91a96af99d79.png">
 
-# 1. Download Assets
+# Option 1: Use GitHub Desktop to clone the repository.
+
+See our [Using Git page.](https://github.com/POINT-VR/POINT-VR-Chapter-1/wiki/Using-Git#github-desktop)
+
+# Option 2: Download Assets Manually from GitHub and open the project via Unity Hub
 1. Go to the [POINT (VR) GitHub repository](https://github.com/POINT-VR/POINT-VR-Chapter-1) and download the ZIP file using the green "Code" button.
 
 <img width="891" alt="POINT VR GitHub repository" src="https://user-images.githubusercontent.com/69097387/191144711-5921f289-90e2-475d-b836-bef17351589a.png"><br>
 
 2. Extract the downloaded ZIP file.
 
-3. Under the Project tab of Unity Hub, click on "New Project". Select 3D Core and create.
+3. Under the Project tab of Unity Hub, click on "Add".
 
-<img width="778" alt="Unity Hub New Project screen" src="https://user-images.githubusercontent.com/69097387/191145420-49db1dd1-14e2-4fd5-a378-85da7c8c8191.png"><br>
+<img width="778" alt="Unity Hub New Project screen" src="https://github.com/user-attachments/assets/87665604-750c-438d-bf4a-7f1df8c200ae"><br>
 
-4. In your computer's File Manager application, navigate to the project folder (there should be an Assets folder inside). Then, replace all of the existing folders with those from the extracted ZIP file.
+4. Load the "POINT-VR-Chapter-1" folder which was extracted from the ZIP file.
+<img width="778" alt="File Explorer with POINT-VR-Chapter-1 path" src="https://github.com/user-attachments/assets/624bd9ca-1960-4ebd-8e4f-910e4f0a3175"><br>
 
 5. Open up the Unity project from Unity Hub. The scene should be loaded and you can start testing / development!
 
