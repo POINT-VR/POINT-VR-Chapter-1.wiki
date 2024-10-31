@@ -43,6 +43,7 @@ See our [Using Git page.](https://github.com/POINT-VR/POINT-VR-Chapter-1/wiki/Us
 <img width="778" alt="Unity Hub New Project screen" src="https://github.com/user-attachments/assets/87665604-750c-438d-bf4a-7f1df8c200ae"><br>
 
 4. Load the "POINT-VR-Chapter-1" folder which was extracted from the ZIP file.
+
 <img width="778" alt="File Explorer with POINT-VR-Chapter-1 path" src="https://github.com/user-attachments/assets/624bd9ca-1960-4ebd-8e4f-910e4f0a3175"><br>
 
 5. Open up the Unity project from Unity Hub. The scene should be loaded and you can start testing / development!
