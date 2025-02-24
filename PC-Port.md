@@ -5,6 +5,12 @@ This will be a guide on how you can test any new features on your local set-up w
 
 The PC Port is current still in development; if you notice any bugs, please join the [Discord](https://discord.gg/DQt9pwcUAc) and write down the steps to reproduce the bug in #testing or in the "PC Port" thread in #action-items.
 
+1. [PC Port Set-Up](#pc-port-set-up)
+2. [Running the PC Port](#running-the-pc-port)
+    1. [Editor](#editor)
+    2. [PC](#pc)
+3. [Controls](#controls)
+
 # PC Port Set-Up
 
 1. On GitHub Desktop, switch to the `pc-port` branch.
