@@ -33,7 +33,7 @@ The PC Port is current still in development; if you notice any bugs, please join
 # Running the PC Port
 
 > [!NOTE] 
-> The PC port relies on mapping existing inputs from VR controllers to keyboard and mouse. Therefore, if the feature you are developing requires modifying input _mappings_, PC port may not work. If so, testing on a physical headset will likely be required. Afterwards, please post in the "PC Port" thread on Discord so that one of the developers can work on adding the new mapping to the PC port.
+> The PC port relies on mapping existing inputs from VR controllers to keyboard and mouse. Therefore, if the feature you are developing requires modifying the [`Controls.inputactions`](https://github.com/POINT-VR/POINT-VR-Chapter-1/blob/develop/POINT-VR-Chapter-1/Assets/POINT/InputAssets/Controls.inputactions) file, PC port may not work. If so, testing on a physical headset will likely be required. Afterwards, please post in the "PC Port" thread on Discord so that one of the developers can work on adding the new mapping to the PC port.
 
 ## Editor
 
@@ -59,10 +59,9 @@ The PC Port is current still in development; if you notice any bugs, please join
 > [!WARNING]
 > For now, please avoid committing any files that have been modified/generated from the building of the PC port, unless otherwise asked to.
 
-
 # Controls
 
-<img src="https://github.com/user-attachments/assets/4d65dc73-adf6-4945-a0f4-b11e97b3ee51" width="800">
+<img src="https://github.com/user-attachments/assets/8bc328c7-967f-4eed-9ad9-a9ab2d3f0d00" width="800">
 
 - Move: WASD
 - Teleport + Interact: Left click
