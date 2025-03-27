@@ -34,3 +34,4 @@ If you've looked through the above 3 pages and done the necessary things, then y
     - XR Rig
     - Teleportation
     - [Subtitles](https://github.com/POINT-VR/POINT-VR-Chapter-1/wiki/Subtitles)
+    - [Narration Skip](https://github.com/POINT-VR/POINT-VR-Chapter-1/wiki/Narration-Skip)
