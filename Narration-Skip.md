@@ -20,4 +20,4 @@ Narration and subtitles are handled using the script `Assets/POINT/Audio/Narrati
 - The `CheckForSkipButtons()` IEnumerator is called when a new audio clip is played using `PlayClipWithSubtitles()`.
 - It uses a while loop to constantly check if the player activates skip functionality during the audio clip duration.
 - When the player decides to skip the audio, it will stop the audio, remove the subtitles, and return when the player has let go of both the right and left `push` buttons. 
-- Wait functions are used to ensure that the player only skips audio and their corresponding subtitles one-by-one with each skip.
+- Wait functions are used to ensure that the player only skips one audio and their corresponding subtitles with each skip.
