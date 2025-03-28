@@ -10,6 +10,7 @@ The PC Port is current still in development; if you notice any bugs, please join
     1. [Editor](#editor)
     2. [PC](#pc)
 3. [Controls](#controls)
+4. [For Programmers](#for-programmers)
 
 # PC Port Set-Up
 
@@ -61,12 +62,62 @@ The PC Port is current still in development; if you notice any bugs, please join
 
 # Controls
 
-<img src="https://github.com/user-attachments/assets/8bc328c7-967f-4eed-9ad9-a9ab2d3f0d00" width="800">
+<img src="https://github.com/user-attachments/assets/238276d0-a621-4d42-be7e-f07b6546fc01" width="800">
 
 - Move: WASD
 - Teleport + Interact: Left click
-- Grab: Right click (Hold)
+- Grab: Right click (Hold) or C
 - Push: R
 - Pull: F
 - Pause: Esc
 - Look around: Mouse
+
+# For Programmers
+
+The rest of this page will discuss the programmatic implementation of the PC port. To summarize, most of the implementation is based on a set of PC control bindings as well as the use of [Platform Dependent Compilations](https://docs.unity3d.com/2022.3/Documentation/Manual/PlatformDependentCompilation.html) in C# scripts.
+
+> [!NOTE]
+> Currently, the conditional compilation used is `#if UNITY_STANDALONE_WIN || UNITY_EDITOR` for a Windows PC and the Unity Editor respectively. For compatibility with MacOS, Unix, etc., this will likely have to be changed to include those platforms as well.
+
+## `PCPortManager.cs`
+
+- Path: `Assets/POINT/InputAssets/PCPortManager.cs`
+- Attached to: Player prefab
+
+This script handles almost all variables and changes that happen when switching from VR to the PC port:
+- UI adjustments (e.g. menu position offset, subtitle height, etc.)
+- Player movement (e.g. walk speed)
+- Appearance of crosshair
+- Deactivation of VR-specific elements (e.g. haptics, appearance of hands, etc.)
+
+Its `Start` and `Update` functions will compile only on specific platforms. `Start` enacts the required changes, whereas `Update` handles player movement. Helper functions allow for adjusting the appearance of the crosshair.
+
+## `PauseController.cs`
+
+- Path: `Assets/POINT/InputAssets/PauseController.cs`
+- Attached to: Player prefab
+
+Platform dependent compilation is used for the following changes to pausing in PC port:
+- Cursor is unlocked and visible (to allow for interaction with UI with a visible mouse cursor)
+- Crosshair visibility toggles on (when unpaused) and off (when paused)
+- The reset position of the UI menu when unpausing
+
+## `XRHardwareController.cs`
+
+- Path: `Assets/POINT/InputAssets/XRHardwareController.cs`
+- Attached to: Main Camera (VR, PC), Left Hand (VR only), Right Hand (VR only)
+
+In the PC port, this script controls the camera movement (i.e. looking around) when the simulation is unpaused.
+
+## `HandController.cs`
+
+- Path: `Assets/POINT/InputAssets/HandController.cs`
+- Attached to: Left Hand (VR only), Right Hand (VR, PC)
+
+> [!NOTE]
+> The right hand is active but not visible in the PC port, achieved through disabling its MeshRenderer in `PCPortManager.cs`. This ensures that there is an active instance of `HandController.cs` in the scene.
+
+This script controls all hand controller inputs (e.g. Pause, Grab, Interact, etc.). For the PC port, the following changes are made:
+- All Raycasts originate from the Camera (using `ScreenPointToRay`) instead of from the hand
+- The crosshair changes color instead of the laser from the hand
+- The velocity of a mass (upon released/thrown) is calculated based on its change in position, as opposed to the velocity of the VR controller
