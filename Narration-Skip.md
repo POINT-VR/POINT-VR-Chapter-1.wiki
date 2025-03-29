@@ -21,3 +21,10 @@ Narration and subtitles are handled using the script `Assets/POINT/Audio/Narrati
 - It uses a while loop to constantly check if the player activates skip functionality during the audio clip duration.
 - When the player decides to skip the audio, it will stop the audio, remove the subtitles, and return when the player has let go of both the right and left `push` buttons. 
 - Wait functions are used to ensure that the player only skips one audio and their corresponding subtitles with each skip.
+
+## Changing Keybindings
+1. Navigate to the player prefab at `Assets/POINT/InputAssets/Player.prefab` and double click it to open it.
+2. Scroll down to the section titled `Narration Manager (Script)`.
+3. Then, navigate to `Assets/POINT/InputAssets` and click on the right arrow on `Controls`.
+4. This should expand to a list of many XRI controller inputs. 
+5. Select your desired XRI input and drag and drop it into `LeftPushingReference` and `RightPushingReference` to change the keybinds for these actions.
