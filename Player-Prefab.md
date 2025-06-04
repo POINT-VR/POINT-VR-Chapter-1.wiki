@@ -23,7 +23,13 @@ More detailed information can be found here: https://docs.unity3d.com/6000.1/Doc
 # Summary of the Player Prefab
 # How to Access the Player Prefab
 The Player Prefab can be found in general with the other prefabs in the Unity editor, in its file location, or in the scenes themselves in Play Mode  
-## General Access
+## General Access Using Favorites
+1. Open the POINT VR project in the Unity editor
+2. Locate the Project window (usually located at the bottom of the Unity Editor)
+3. Click on the Favorites section, then select All Prefabs to view all prefab assets.
+4. Double Click on the Player Prefab located among the other prefabs on the right
+
+![](https://github.com/user-attachments/assets/723d3d33-b62b-4e6a-ba92-fe4218ec02a7)
 ## Accessing the Player Prefab in the Scene
 # Ways to Use the Player Prefab
 # When to Edit the Player Prefab
