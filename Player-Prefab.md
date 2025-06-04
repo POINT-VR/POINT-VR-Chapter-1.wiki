@@ -7,9 +7,19 @@ This guide is aimed towards developers and contains the following sections:
 5. [When to Edit the Player Prefab](#When-to-Edit-the-Player-Prefab)
 
 # Prefab Overview
-Unity Prefabs are a great tool for re-using GameObjects throughout a scene or multiple scenes. Prefabs have a myriad of benefits over simply making copies of a GameObjects. Prefabs allow you to instantly make changes across all copies, keep cleanliness in the Editor and in Version Control (prefabs have their own .prefab files which allows for easy management of changes through Git), optimize performance, easily instantiate new GameObjects at runtime, and much more.
+Unity Prefabs are a great tool for re-using GameObjects throughout a scene or multiple scenes. Prefabs have a myriad of benefits over simply making copies of a GameObject:
+*  Prefabs allow you to instantly make changes across all instances of a Prefab by just changing the prefab asset (no need to change each copy one by one)
+* Prefabs help keep cleanliness in the Editor (no duplicated objects and cluttering of scenes with redundant data)
+* Prefabs keep Version Control easy (prefabs have their own .prefab files which allows for easy management of changes through Git)
+* Performance Optimization, especially in larger projects
+* With prefabs you can easily instantiate new GameObjects from the assets at runtime
+* Much more
 
-More information can be found here: https://docs.unity3d.com/6000.1/Documentation/Manual/Prefabs.html
+For this reason, we use many of them throughout our project:
+
+![](https://github.com/user-attachments/assets/c8be4eb1-e7b3-42c7-91ef-f3481a5e323a)
+
+More detailed information can be found here: https://docs.unity3d.com/6000.1/Documentation/Manual/Prefabs.html
 # Summary of the Player Prefab
 # How to Access the Player Prefab
 The Player Prefab can be found in general with the other prefabs in the Unity editor, in its file location, or in the scenes themselves in Play Mode  
