@@ -7,7 +7,7 @@ This guide is aimed towards developers and contains the following sections:
 5. [When to Edit the Player Prefab](#When-to-Edit-the-Player-Prefab)
 
 # Prefab Overview
-Unity Prefabs are a great tool for re-using GameObjects throughout a scene or multiple scenes. Prefabs have a myriad of benefits over simply making copies of a GameObject:
+Unity Prefabs are a great tool for re-using GameObjects throughout a scene or multiple scenes by allowing them to have multiple instances with each instance being in sync. Prefabs have a myriad of benefits over simply making copies of a GameObject:
 *  Prefabs allow you to instantly make changes across all instances of a Prefab by just changing the prefab asset (no need to change each copy one by one)
 * Prefabs help keep cleanliness in the Editor (no duplicated objects and cluttering of scenes with redundant data)
 * Prefabs keep Version Control easy (prefabs have their own .prefab files which allows for easy management of changes through Git)
