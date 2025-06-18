@@ -3,8 +3,7 @@ This guide is aimed towards developers and contains the following sections:
 1. [Prefab Overview](#Prefab-Overview)
 2. [Summary of the Player Prefab](#Summary-of-the-Player-Prefab)
 3. [How to Access the Player Prefab](#How-to-Access-the-Player-Prefab)
-4. [Ways to Use the Player Prefab](#Ways-to-Use-the-Player-Prefab)
-5. [When to Edit the Player Prefab](#When-to-Edit-the-Player-Prefab)
+4. [When to Edit the Player Prefab](#When-to-Edit-the-Player-Prefab)
 
 # Prefab Overview
 Unity Prefabs are a great tool for re-using GameObjects throughout a scene or multiple scenes by allowing them to have multiple instances with each instance being in sync. Prefabs have a myriad of benefits over simply making copies of a GameObject:
@@ -64,7 +63,6 @@ The Player Prefab can be found in general with the other prefabs in the Unity ed
 5. Click on the Player(Clone) gameObject that is a child of PlayerBase (this is the instance of the prefab used in the scene)
 
 ![](https://github.com/user-attachments/assets/ff24773b-ac42-4d1f-af41-f53f420fa720)
-# Ways to Use the Player Prefab
 # When to Edit the Player Prefab
 For most project tasks, directly interacting with the Player Prefab will not be necessary, and editing it should be avoided when possible. However, certain changes will require the Player Prefab to change, and only in these cases should you push changes to the Player.prefab file. Some possible scenarios in which editing the Player Prefab is necessary include:
 * Adding a new toggle or button onto the menu
