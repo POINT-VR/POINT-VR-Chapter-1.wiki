@@ -66,5 +66,12 @@ The Player Prefab can be found in general with the other prefabs in the Unity ed
 ![](https://github.com/user-attachments/assets/ff24773b-ac42-4d1f-af41-f53f420fa720)
 # Ways to Use the Player Prefab
 # When to Edit the Player Prefab
-For most project tasks, directly interacting with the Player Prefab will not be necessary. Editing the Player Prefab should be avoided when possible as changes to the Player Prefab from multiple branches are hard to merge. However, certain changes will require the Player Prefab to change, and only in these cases should you push changes to the Player.prefab file. Some possible scenarios in which editing the Player Prefab is necessary include
-* 
+For most project tasks, directly interacting with the Player Prefab will not be necessary, and editing it should be avoided when possible. However, certain changes will require the Player Prefab to change, and only in these cases should you push changes to the Player.prefab file. Some possible scenarios in which editing the Player Prefab is necessary include:
+* Adding a new toggle or button onto the menu
+* Changing the font of the subtitles
+* Changing the shortening of the laser when opening/closing the menu
+* Changing the distance the pause menu spawns from the camera
+* Changing the audio for teleporting or clicking on an object
+* Adding a new binding to the controls
+
+The main rule of thumb when pushing changes to the Player Prefab is to ensure that the Player.prefab file is changed specifically because you intended to make a change to this prefab for a necessary reason. If you see that you have changed the file as part of a larger amount of changes and can't concretely write down why this file was changed, do not push the changes. This applies in general for any other prefab or file but it is most important for the Player Prefab.
