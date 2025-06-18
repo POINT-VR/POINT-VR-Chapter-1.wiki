@@ -1,4 +1,3 @@
-# This Page is Currently Under Construction
 This guide is aimed towards developers and contains the following sections:
 1. [Prefab Overview](#Prefab-Overview)
 2. [Summary of the Player Prefab](#Summary-of-the-Player-Prefab)
