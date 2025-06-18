@@ -13,7 +13,6 @@ Unity Prefabs are a great tool for re-using GameObjects throughout a scene or mu
 * Prefabs keep Version Control easy (prefabs have their own .prefab files which allows for easy management of changes through Git)
 * Performance Optimization, especially in larger projects
 * With prefabs you can easily instantiate new GameObjects from the assets at runtime
-* Many more
 
 For this reason, we use many of them throughout our project:
 
@@ -24,7 +23,7 @@ More detailed information can be found here: https://docs.unity3d.com/6000.1/Doc
 > [!NOTE] 
 > More detailed information on the individual scripts making up the Player Prefab may be available on individual wiki pages in the future. When such pages are made, I will reference them here.
 
-The Player Prefab in particular is a vital prefab that plays many roles in our simulation. It consists of a hierarchy of gameObjects stemming from the parent gameObject, Player. The Player gameObject itself contains the TurnController, PauseController, and NarrationManager scripts which respectively deal with rotating the camera as you move, dealing with game pauses and the opening/closing of the menu, and ensuring the playing of audio and subtitles. It additionally contains the Scene Controller, LeftHand, RightHand, and Main Camera gameObjects as children. Their roles are highlighted below:
+The Player Prefab in particular is a vital prefab that plays many roles in our simulation. It consists of a hierarchy of gameObjects stemming from the parent gameObject Player. The Player gameObject itself contains the TurnController, PauseController, and NarrationManager scripts which respectively deal with rotating the camera as you move, dealing with game pauses and the opening/closing of the menu, and ensuring the playing of audio and subtitles. It additionally contains the Scene Controller, LeftHand, RightHand, and Main Camera gameObjects as children. Their roles are highlighted below:
 ## Scene Controller
 This gameObject contains the SceneController.cs script attached to it which communicates the player's settings to the GameManager before switching scenes and then retrieves this information upon being instantiated. These settings and player data include:
 * The audio source corresponding to the game's music
@@ -58,6 +57,13 @@ The Player Prefab can be found in general with the other prefabs in the Unity ed
 
 ![](https://github.com/user-attachments/assets/3a1ea2bc-e989-454d-98a4-eb031991012a)
 ## Accessing the Player Prefab in the Scene
+1. Open the POINT VR project in the Unity editor
+2. Ensure that you are in any scene, and enter Play Mode
+3. Locate the Hierarchy window (this is where all the gameObjects in the scene are listed)
+4. Expand the PlayerBase gameObject
+5. Click on the Player(Clone) gameObject that is a child of PlayerBase (this is the instance of the prefab used in the scene)
+
+![](https://github.com/user-attachments/assets/ff24773b-ac42-4d1f-af41-f53f420fa720)
 # Ways to Use the Player Prefab
 # When to Edit the Player Prefab
 For most project tasks, directly interacting with the Player Prefab will not be necessary. Editing the Player Prefab should be avoided when possible as changes to the Player Prefab from multiple branches are hard to merge. However, certain changes will require the Player Prefab to change, and only in these cases should you push changes to the Player.prefab file. Some possible scenarios in which editing the Player Prefab is necessary include
