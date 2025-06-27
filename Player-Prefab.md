@@ -6,7 +6,7 @@ This guide is aimed towards developers and contains the following sections:
 
 # Prefab Overview
 Unity Prefabs are a great tool for re-using GameObjects throughout a scene or multiple scenes by allowing them to have multiple instances with each instance being in sync. Prefabs have a myriad of benefits over simply making copies of a GameObject:
-*  Prefabs allow you to instantly make changes across all instances of a Prefab by just changing the prefab asset (no need to change each copy one by one)
+* Prefabs allow you to instantly make changes across all instances of a Prefab by just changing the prefab asset (no need to change each copy one by one)
 * Prefabs help keep cleanliness in the Editor (no duplicated objects and cluttering of scenes with redundant data)
 * Prefabs keep Version Control easy (prefabs have their own .prefab files which allows for easy management of changes through Git)
 * Performance Optimization, especially in larger projects
@@ -23,21 +23,25 @@ More detailed information can be found here: https://docs.unity3d.com/6000.1/Doc
 
 The Player Prefab in particular is a vital prefab that plays many roles in our simulation. It consists of a hierarchy of gameObjects stemming from the parent gameObject Player. The Player gameObject itself contains the TurnController, PauseController, and NarrationManager scripts which respectively deal with rotating the camera as you move, game pauses and the opening/closing of the menu, and ensuring the playing of audio and subtitles. It additionally contains the Scene Controller, LeftHand, RightHand, and Main Camera gameObjects as children. Their roles are highlighted below:
 ## Scene Controller
-This gameObject contains the SceneController.cs script attached to it which communicates the player's settings to the GameManager before switching scenes and then retrieves this information upon being instantiated. These settings and player data include:
+This gameObject contains the [SceneController.cs](https://github.com/POINT-VR/POINT-VR-Chapter-1/wiki/SceneController.cs) script attached to it which communicates the player's settings to the GameManager before switching scenes and then retrieves this information upon being instantiated. These settings and player data include:
 * The audio source corresponding to the game's music
 * The state of the UI Slider for audio
 * The state of the menu toggles
+
 ## LeftHand and RightHand
-These gameObjects and the scripts attached to them deal with everything to do with the in-simulation controls, the highlighting of objects, the grabbing and pushing/pulling of objects, and all the other unique ways you can interact with various objects in the scenes. These interactions are enabled through the HandController.cs script, while the XRHardwareController.cs script is used to represent these gameObjects as the actual VR Controllers.
+These gameObjects and the scripts attached to them deal with everything to do with the in-simulation controls, the highlighting of objects, the grabbing and pushing/pulling of objects, and all the other unique ways you can interact with various objects in the scenes. These interactions are enabled through the HandController.cs script, while the [XRHardwareController.cs](https://github.com/POINT-VR/POINT-VR-Chapter-1/wiki/XRHardwareController.cs) script is used to represent these gameObjects as the actual VR Controllers.
+
 ## Main Camera
-This gameObject as implied by its name serves as the camera which dictates the orientation of the visuals to the player when in the headset. It utilizes the XRHardwareController.cs script to represent the physical hardware of the headset in game. This gameObject also plays the following roles:
+This gameObject as implied by its name serves as the camera which dictates the orientation of the visuals to the player when in the headset. It utilizes the [XRHardwareController.cs](https://github.com/POINT-VR/POINT-VR-Chapter-1/wiki/XRHardwareController.cs) script to represent the physical hardware of the headset in game. This gameObject also plays the following roles:
 * It is where the narration audio and music in the scene play from
 * It holds the menu and instructional test under its child object UI Container
 * It holds the subtitles under its child object Overlay Container
+
 ## How the Player Prefab enters the Scene
 You may have noticed that you are unable to find the Player Prefab in the scene prior to entering Play Mode. This is due to the fact that it is "copied" into the scene at its start. In each scene there is a PlayerBase gameObject which contains the script PlayerSpawner.cs. This script instantiates a new Player object as an instance of the Player Prefab, and makes it a child of the PlayerBase gameObject as soon as the scene starts to play.
 # How to Access the Player Prefab
-The Player Prefab can be found in general with the other prefabs in the Unity editor, in its file location, or in the scenes themselves in Play Mode  
+The Player Prefab can be found in general with the other prefabs in the Unity editor, in its file location, or in the scenes themselves in Play Mode 
+ 
 ## General Access Using Favorites
 1. Open the POINT VR project in the Unity editor
 2. Locate the Project window (usually located at the bottom of the Unity Editor)
@@ -48,7 +52,7 @@ The Player Prefab can be found in general with the other prefabs in the Unity ed
 ## Access Through File Location
 1. Open the POINT VR project in the Unity editor
 2. Locate the Project window (usually located at the bottom of the Unity Editor)
-3. Expand the Assets Folder in the file heirarchy
+3. Expand the Assets Folder in the file hierarchy
 4. Expand the POINT Folder under Assets
 5. Click on the InputAssets folder under POINT
 6. Double click on the Player Prefab located among the scripts and other assets on the right
