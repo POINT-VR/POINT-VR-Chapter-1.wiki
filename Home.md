@@ -27,11 +27,13 @@ If you've looked through the above 3 pages and done the necessary things, then y
 * [Creating a Unity project from this repository](https://github.com/POINT-VR/POINT-VR-Chapter-1/wiki/Creating-a-Unity-project-from-this-repository)
 * Scripts
     - GridScript.cs
+    - [XRHardwareController.cs](https://github.com/POINT-VR/POINT-VR-Chapter-1/wiki/XRHardwareController.cs)
+    - [SceneController.cs](https://github.com/POINT-VR/POINT-VR-Chapter-1/wiki/SceneController.cs)
 * Implementations
     - [UI Menu](https://github.com/POINT-VR/POINT-VR-Chapter-1/wiki/UI-Menu)
     - Skybox
     - Hand Models
-    - XR Rig
+    - [Player Prefab](https://github.com/POINT-VR/POINT-VR-Chapter-1/wiki/Player-Prefab)
     - Teleportation
     - [Subtitles](https://github.com/POINT-VR/POINT-VR-Chapter-1/wiki/Subtitles)
     - [Narration Skip](https://github.com/POINT-VR/POINT-VR-Chapter-1/wiki/Narration-Skip)
