@@ -41,7 +41,7 @@
 16) Ensure the Target API Level is set to Automatic (highest installed)
 17) Close Other Settings and open Publishing Settings
 18) Ensure the custom keystore is set to the path: ProjectSettings/pointvr.keystore
-19) Enter the password (it is pinned in the #group1 channel on our discord)
+19) Enter the password (it is pinned in the #vr-prod-general channel on our discord)
 20) Ensure the project key alias is set to pointvr
 21) Enter the password again (same one)
 
