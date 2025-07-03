@@ -1,6 +1,6 @@
 # How to Test the APK Builds
 
-## Setting Up Your Testing Environment for Sideloading Android APKS
+## Setting Up Your Testing Environment for Sideloading Android APKs
 
 1) On your PC, Download the __Advanced Installer__ of SideQuest: https://sidequestvr.com/download
 2) The official SideQuest site has detailed instructions if you get stuck installing SideQuest and connecting it to your Quest headset.
@@ -52,6 +52,22 @@ Refer to this thread for more information: https://forum.unity.com/threads/unity
 7.) Open Virtual Desktop in your Quest 2 and launch SteamVR.  
 8.) Hit play in your Unity project and begin testing. 
 
-## [Experimental] Emulating on a PC
-*Under construction.
-To see a guide on testing via the Unity editor on a PC see [here](https://github.com/POINT-VR/POINT-VR-Chapter-1/wiki/Testing-Without-a-Headset).
+# Using the Oculus Link
+
+We currently do not have instructions on how to set up the Quest Link cable or Air Link to test the project in Unity. However, for developers who are using Oculus link to run the simulation in a headset from the Unity Editor, the following additional steps need to be taken:
+
+1. Go to `File -> Build Settings`. Switch the platform to Android if it is not already the current platform.
+
+    > <img width="500"  src="https://github.com/user-attachments/assets/451fa0e9-b6de-43a8-9c57-ece7c3da4837" />
+
+2. From Build Settings, navigate to `Player Settings` (bottom-left button). Ensure you are on the Android tab.
+
+    > <img width="500"  src="https://github.com/user-attachments/assets/32869fad-6be2-490e-a1b5-e17d05521e36" />
+
+3. Scroll down to `Other Settings -> Scripting Define Symbols`, *delete* `IS_NOT_USING_OCULUS_LINK` and save.
+
+    > <img width="500"  src="https://github.com/user-attachments/assets/4d829032-3649-4c94-84b6-bbfc9a8028dd" />
+
+> [!WARNING] 
+> This change to the settings (`Settings.json`) should *NOT* be committed.
+
