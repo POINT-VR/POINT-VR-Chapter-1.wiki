@@ -7,8 +7,14 @@ This guide is aimed towards developers and contains the following sections:
 
 # Summary of PauseController.cs
 # Where To Find PauseController.cs
+## Access Through Local File System
+1. Find and open the folder where you cloned the Point-VR-Chapter-1 Github Repository
+2. Open the Point-VR-Chapter-1 Directory
+3. Open the Assets Directory
+4. Open the POINT Directory
+5. Open the InputAssets Directory
+6. The PauseController.cs script should be in this folder and you should be able to open this in your code editor
 ## Access Through Unity Editor
-## Access Through Local Directory System
 ## Location in the Scene
 The PauseController.cs script is attached to the Player object in the Unity scenes, and can thus be found in the scene through the following steps:
 1. Open the POINT VR project in the Unity editor
