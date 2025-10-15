@@ -6,6 +6,13 @@ This guide is aimed towards developers and contains the following sections:
 4. [Editing of PauseController.cs](#Editing-of-PauseController.cs)
 
 # Summary of PauseController.cs
+The PauseController.cs script manages the pausing and resuming of the simulation, as well as the displaying of the pause menu. The script listens for a specific input action to toggle the pause state, and does the following things when the game is paused:
+- Stops in-simulation time and pauses audio
+- Shows the pause menu and repositions the UI relative to the camera
+- Temporarily disables gameObjects not part of the Player
+- Adjusts hand interactions and laser visuals to prevent interference with the menu
+The script also provides the methods Pause() and unPause() for other scripts to control the pause state.
+
 # Where To Find PauseController.cs
 ## Access Through Local File System
 1. Find and open the folder where you cloned the Point-VR-Chapter-1 Github Repository
