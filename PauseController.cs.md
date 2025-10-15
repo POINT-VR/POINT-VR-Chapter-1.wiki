@@ -11,6 +11,7 @@ The PauseController.cs script manages the pausing and resuming of the simulation
 - Shows the pause menu and repositions the UI relative to the camera
 - Temporarily disables gameObjects not part of the Player
 - Adjusts hand interactions and laser visuals to prevent interference with the menu
+
 The script also provides the methods Pause() and unPause() for other scripts to control the pause state.
 
 # Where To Find PauseController.cs
