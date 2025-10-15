@@ -7,7 +7,7 @@ This guide is aimed towards developers and contains the following sections:
 
 # Summary of PauseController.cs
 The PauseController.cs script manages the pausing and resuming of the simulation, as well as the displaying of the pause menu. The script listens for a specific input action to toggle the pause state, and does the following things when the simulation is paused:
-- Stops in-simulation time and pauses audio
+- Stops in-simulation time and pauses audio and subtitle progression
 - Shows the pause menu and repositions the UI relative to the camera
 - Temporarily disables gameObjects not part of the Player
 - Adjusts hand interactions and laser visuals to prevent interference with the menu
