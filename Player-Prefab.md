@@ -14,7 +14,7 @@ Unity Prefabs are a great tool for re-using GameObjects throughout a scene or mu
 
 For this reason, we use many of them throughout our project:
 
-![](files_for_wiki/player_prefab/Prefab_Assets.png)
+![](https://raw.githubusercontent.com/POINT-VR/POINT-VR-Chapter-1/refs/heads/develop/files_for_wiki/player_prefab/Prefab_Assets.png)
 
 More detailed information can be found here: https://docs.unity3d.com/6000.1/Documentation/Manual/Prefabs.html
 # Summary of the Player Prefab
@@ -48,7 +48,7 @@ The Player Prefab can be found in general with the other prefabs in the Unity ed
 3. Click on the Favorites section, then select All Prefabs to view all prefab assets.
 4. Double click on the Player Prefab located among the other prefabs on the right
 
-![](https://github.com/user-attachments/assets/723d3d33-b62b-4e6a-ba92-fe4218ec02a7)
+[![](https://github.com/user-attachments/assets/723d3d33-b62b-4e6a-ba92-fe4218ec02a7)](https://raw.githubusercontent.com/POINT-VR/POINT-VR-Chapter-1/refs/heads/develop/files_for_wiki/player_prefab/General_Access.png)
 ## Access Through File Location
 1. Open the POINT VR project in the Unity editor
 2. Locate the Project window (usually located at the bottom of the Unity Editor)
@@ -57,7 +57,7 @@ The Player Prefab can be found in general with the other prefabs in the Unity ed
 5. Click on the InputAssets folder under POINT
 6. Double click on the Player Prefab located among the scripts and other assets on the right
 
-![](https://github.com/user-attachments/assets/3a1ea2bc-e989-454d-98a4-eb031991012a)
+![](https://raw.githubusercontent.com/POINT-VR/POINT-VR-Chapter-1/refs/heads/develop/files_for_wiki/player_prefab/FileLocation_Access.png)
 ## Accessing the Player Prefab in the Scene
 1. Open the POINT VR project in the Unity editor
 2. Ensure that you are in any scene, and enter Play Mode
@@ -65,7 +65,7 @@ The Player Prefab can be found in general with the other prefabs in the Unity ed
 4. Expand the PlayerBase gameObject
 5. Click on the Player(Clone) gameObject that is a child of PlayerBase (this is the instance of the prefab used in the scene)
 
-![](https://github.com/user-attachments/assets/ff24773b-ac42-4d1f-af41-f53f420fa720)
+![](https://raw.githubusercontent.com/POINT-VR/POINT-VR-Chapter-1/refs/heads/develop/files_for_wiki/player_prefab/Scene_Access.png)
 # When to Edit the Player Prefab
 For most project tasks, directly interacting with the Player Prefab will not be necessary, and editing it should be avoided when possible. However, certain changes will require the Player Prefab to change, and only in these cases should you push changes to the Player.prefab file. Some possible scenarios in which editing the Player Prefab is necessary include:
 * Adding a new toggle or button onto the menu
