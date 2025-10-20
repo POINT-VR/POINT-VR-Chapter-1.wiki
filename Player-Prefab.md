@@ -14,7 +14,7 @@ Unity Prefabs are a great tool for re-using GameObjects throughout a scene or mu
 
 For this reason, we use many of them throughout our project:
 
-![](https://github.com/user-attachments/assets/eb368104-67a2-45b8-8057-fa1597bc9ce6)
+![](files_for_wiki/player_prefab/Prefab_Assets.png)
 
 More detailed information can be found here: https://docs.unity3d.com/6000.1/Documentation/Manual/Prefabs.html
 # Summary of the Player Prefab
